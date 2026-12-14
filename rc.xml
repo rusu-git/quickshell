@@ -1,0 +1,77 @@
+<?xml version="1.0" ?>
+<labwc_config>
+
+<desktops number="4" />
+  
+<keyboard>
+   <default />
+   <!-- The W- prefix refers to the Super key -->
+   <keybind key="A-c">
+     <action name="Close"/>
+   </keybind>
+   <keybind key="A-q">
+     <action name="Execute" command="foot" />
+   </keybind>
+   <keybind key="A-w">
+     <action name="Execute" command="vivaldi" />
+   </keybind>
+   <keybind key="A-e">
+     <action name="Execute" command="thunar" />
+   </keybind>
+
+<!-- Volume up -->
+<keybind key="XF86AudioRaiseVolume">
+  <action name="Execute" command="wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+" />
+</keybind>
+
+<!-- Volume down -->
+<keybind key="XF86AudioLowerVolume">
+  <action name="Execute" command="wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-" />
+</keybind>
+
+<!-- Mute / unmute -->
+<keybind key="XF86AudioMute">
+  <action name="Execute" command="wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle" />
+</keybind>
+
+   <keybind key="A-1">
+      <action name="GoToDesktop" to="1" />
+      <action name="Execute" command="sh -c 'echo 1 > $XDG_RUNTIME_DIR/labwc-ws'" />
+    </keybind>
+    <keybind key="A-2">
+      <action name="GoToDesktop" to="2" />
+      <action name="Execute" command="sh -c 'echo 2 > $XDG_RUNTIME_DIR/labwc-ws'" />
+    </keybind>
+    <keybind key="A-3">
+      <action name="GoToDesktop" to="3" />
+      <action name="Execute" command="sh -c 'echo 3 > $XDG_RUNTIME_DIR/labwc-ws'" />
+    </keybind>
+    <keybind key="A-4">
+      <action name="GoToDesktop" to="4" />
+      <action name="Execute" command="sh -c 'echo 4 > $XDG_RUNTIME_DIR/labwc-ws'" />
+    </keybind>
+   
+</keyboard>
+
+<theme>
+  <dropShadows>yes</dropShadows>
+  <name>teto</name>
+</theme>
+
+<placement>
+  <policy>cursor</policy>
+</placement>
+
+<mouse>
+  <default />
+  <context name="Frame">
+    <mousebind button="A-Left" action="Press">
+      <action name="Move"/>
+    </mousebind>
+    <mousebind button="A-Right" action="Press">
+      <action name="Resize"/>
+    </mousebind>
+  </context>
+</mouse>
+
+</labwc_config>

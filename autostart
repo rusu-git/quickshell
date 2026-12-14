@@ -1,0 +1,4 @@
+wlr-randr --output eDP-1 --scale 1.75 --adaptive-sync enabled &
+swaybg -m fill -i ~/Pictures/Kasanem.jpeg &
+echo 1 > "$XDG_RUNTIME_DIR/labwc-ws"
+quickshell &
